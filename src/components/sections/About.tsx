@@ -232,12 +232,12 @@ export default function About() {
                       <li>
                         {PROFILE.altRole} · {PROFILE.role}
                       </li>
-                      <li>3+ years across UX/UI, web design and digital products; 2+ in enterprise SaaS and AI</li>
+                      <li>3+ years in enterprise SaaS, AI-powered solutions and digital products</li>
                       <li>
                         {EDUCATION[0].title}, {EDUCATION[0].place}
                       </li>
-                      <li>eTRACK+ AI Invoice Review · Accumen Management Console</li>
-                      <li>Client projects: Akerbla, IESO &amp; Oncor</li>
+                      <li>6 in-house products · 5 client projects · 6 independent projects</li>
+                      <li>{PROFILE.languages.map((l) => l.name).join(" · ")}</li>
                     </ul>
                     <p className="idsig">{PROFILE.name}</p>
                     <p className="idhello">If found, say hello · {PROFILE.email}</p>
@@ -262,6 +262,10 @@ export default function About() {
               <div>
                 <dt>Currently</dt>
                 <dd>UX/UI Designer, ANB Systems a DNV Company</dd>
+              </div>
+              <div>
+                <dt>Languages</dt>
+                <dd>{PROFILE.languages.map((l) => `${l.name} (${l.level.toLowerCase()})`).join(", ")}</dd>
               </div>
               <div>
                 <dt>Email</dt>

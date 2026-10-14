@@ -14,7 +14,7 @@ npm run build && npm start
 ## Content
 
 **All text lives in `src/lib/data.ts`** and comes from `Kishores_UX_UI_Designer_Resume.pdf` (including its embedded
-LinkedIn and Behance links). Components only read from that file. The résumé is a UX/UI designer's, so the brief's
+LinkedIn link). Components only read from that file. The résumé is a UX/UI designer's, so the brief's
 developer-only parts were adapted rather than invented:
 
 | # | Section | Component | Source in résumé |
@@ -22,14 +22,13 @@ developer-only parts were adapted rather than invented:
 | – | Hero | `hero/Hero.tsx` | Name, role, headline, tools line |
 | 01 | About (lanyard ID card) | `sections/About.tsx` | Summary (verbatim), contact, location |
 | 02 | Skills (periodic table) | `sections/Skills.tsx` | Expertise, Design tools, AI tools |
-| 03 | Work (accordion) | `sections/Work.tsx` | Selected Initiatives + Client Projects |
+| 03 | Work (two accordions) | `sections/Work.tsx` | Inhouse Products (3) + Client Projects (5) |
 | 04 | Experience (timeline) | `sections/Experience.tsx` | Education + Professional Experience |
-| 05 | Highlights (pinned gallery) | `sections/Highlights.tsx` | Only stated figures: 3+, 2+, 30+, 3, 0→1 |
+| 05 | Highlights (pinned gallery) | `sections/Highlights.tsx` | Only stated figures: 3+ yrs, 6 in-house, 5 client, 6 independent, 180+, 30+ |
 | 06 | Contact | `sections/Contact.tsx` | Email, phone, LinkedIn, Behance |
 
 Removed because the résumé has no data for them: **Certifications**, GitHub links, CGPA/honours, ID numbers,
-coding-platform achievements. The "Illustrative UI" panels in Work are hand-built CSS sketches, labelled as such —
-they are not real screenshots.
+coding-platform achievements. Work panels show only figures stated in the résumé (screens, months, enhancements) — no invented UI screenshots.
 
 ## Rebuilding the hero video
 

@@ -9,7 +9,6 @@ export const BRAND: Record<string, { src: string; tint: string }> = {
   illustrator: { src: "/logos/illustrator.svg", tint: "#ff9a00" },
   premierepro: { src: "/logos/premierepro.svg", tint: "#9999ff" },
   claude: { src: "/logos/claude.svg", tint: "#d97757" },
-  behance: { src: "/logos/behance.svg", tint: "#1769ff" },
 };
 
 const L = { fill: "none", stroke: "currentColor", strokeWidth: 1.4, strokeLinecap: "round", strokeLinejoin: "round" } as const;

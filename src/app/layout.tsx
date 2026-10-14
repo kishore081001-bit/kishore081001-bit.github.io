@@ -25,7 +25,7 @@ const mono = localFont({
 });
 
 const title = `${PROFILE.name} — ${PROFILE.role} · ${PROFILE.altRole}`;
-const description = `${PROFILE.altRole} with 3+ years of experience across UX/UI, web design, and digital products. ${PROFILE.headline}.`;
+const description = PROFILE.summaryLead;
 
 export const metadata: Metadata = {
   metadataBase: new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000"),
