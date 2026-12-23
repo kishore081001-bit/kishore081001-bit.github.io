@@ -21,7 +21,7 @@ const css = `
 .kick{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--mute);display:flex;gap:10px}
 .kick b{font-weight:500;color:var(--ink)}
 .bl h3{font-size:clamp(26px,2.7vw,42px);font-weight:700;letter-spacing:-.045em;line-height:1;margin-top:16px}
-.bl p.d{margin-top:16px;font-size:15.5px;line-height:1.55;color:var(--ink-2);max-width:520px}
+.bl p.d{margin-top:14px;font-size:15.5px;line-height:1.55;color:var(--ink-2);max-width:520px}
 .feat{display:grid;grid-template-columns:1fr 1fr;gap:6px 22px;margin-top:20px}
 .feat li{position:relative;padding-left:16px;font-size:13.5px;line-height:1.4;color:var(--ink-2)}
 .feat li::before{content:"";position:absolute;left:0;top:.5em;width:6px;height:6px;border-radius:50%;background:var(--ink)}
@@ -96,12 +96,11 @@ function Accordion({ items, label }: { items: Project[]; label: string }) {
                       <b>{p.index}</b> {p.kicker}
                     </p>
                     <h3>{p.title}</h3>
-                    <p className="d">{p.description}</p>
-                    <ul className="feat">
-                      {p.features.map((f) => (
-                        <li key={f}>{f}</li>
-                      ))}
-                    </ul>
+                    {p.paragraphs.map((t) => (
+                      <p className="d" key={t}>
+                        {t}
+                      </p>
+                    ))}
                     <div className="tags">
                       {p.tags.map((t) => (
                         <span key={t}>{t}</span>
@@ -144,7 +143,7 @@ export default function Work() {
               <div className="grp-h">
                 <h3>{g.label}</h3>
                 <span>
-                  {String(items.length).padStart(2, "0")} · {g.note}
+                  {String(items.length).padStart(2, "0")} projects
                 </span>
               </div>
               <Accordion items={items} label={g.label} />

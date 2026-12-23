@@ -54,7 +54,7 @@ export default function Skills() {
       <div className="wrap">
         <SectionHead n="02" label="Skills" lead="The periodic table of my" accent="craft." id="skills-h" />
         <p className="rv" style={cv({ "--i": 2, marginTop: 22, maxWidth: 560, color: "var(--mute)", lineHeight: 1.55 })}>
-          Every item from the résumé&apos;s Expertise and Design &amp; AI Tools lists, as an element. Hover or focus a tile to inspect it.
+          Every item from the résumé&apos;s Core Competencies and Design &amp; AI Tools lists, as an element. Hover or focus a tile to inspect it.
         </p>
 
         <div className="sk-grid">
@@ -126,7 +126,7 @@ export default function Skills() {
                   <b>From the résumé</b>
                   {isBrand(active.id) || active.family === "design-tools" || active.family === "ai-tools"
                     ? "Listed under Design & AI Tools."
-                    : "Listed under Expertise."}
+                    : "Listed under Core Competencies."}
                 </>
               )}
             </div>

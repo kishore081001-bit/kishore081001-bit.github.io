@@ -22,9 +22,9 @@ developer-only parts were adapted rather than invented:
 | – | Hero | `hero/Hero.tsx` | Name, role, headline, tools line |
 | 01 | About (lanyard ID card) | `sections/About.tsx` | Summary (verbatim), contact, location |
 | 02 | Skills (periodic table) | `sections/Skills.tsx` | Expertise, Design tools, AI tools |
-| 03 | Work (two accordions) | `sections/Work.tsx` | Inhouse Products (3) + Client Projects (5) |
+| 03 | Work (two accordions) | `sections/Work.tsx` | Selected projects (4) + Additional projects (4) |
 | 04 | Experience (timeline) | `sections/Experience.tsx` | Education + Professional Experience |
-| 05 | Highlights (pinned gallery) | `sections/Highlights.tsx` | Only stated figures: 3+ yrs, 6 in-house, 5 client, 6 independent, 180+, 30+ |
+| 05 | Highlights (pinned gallery) | `sections/Highlights.tsx` | Only stated figures: 3+ yrs, 6 in-house, 5 client, 180+ / 150+ / 100+ screens, 30+ eTRACK+ enhancements |
 | 06 | Contact | `sections/Contact.tsx` | Email, phone, LinkedIn, Behance |
 
 Removed because the résumé has no data for them: **Certifications**, GitHub links, CGPA/honours, ID numbers,

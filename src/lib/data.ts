@@ -1,34 +1,36 @@
 /**
  * Single source of truth for every piece of content on the site.
- * Everything below is taken from the updated Kishores_UX_UI_Designer_Resume.pdf
+ * Everything below is taken from the latest Kishore_Resume.pdf (Dec 2026)
  * (including the hyperlinks embedded in the PDF). Nothing here is invented.
  * Components only read from this file.
  */
 
 export const PROFILE = {
-  name: "Kishore S",
+  name: "Kishore Saravanan",
   firstName: "Kishore",
   initials: "KS",
-  role: "UX UI Designer",
+  role: "UX/UI Designer",
   altRole: "Product Designer",
-  headline: "3+ Years Experience | Enterprise SaaS & AI Product Design | 0→1 Design | Complex Workflow Design",
-  toolsLine: "Figma | Prototyping | Design Systems | Human-in-the-Loop AI",
+  /** The résumé's role line. */
+  headline: "UX Designer | Product Designer | UI/UX Designer",
+  /** The résumé's one-line tagline under the name. */
+  toolsLine: "3+ years of experience across enterprise SaaS, AI-powered platforms and complex operational workflows.",
   email: "kishore081001@gmail.com",
   phone: "+91 735 835 9526",
   phoneHref: "tel:+917358359526",
   location: "Chennai, India",
   /** Verbatim from the résumé's "Professional Summary". */
   resumeSummary:
-    "UX/UI & Product Designer with 3+ years of experience in enterprise SaaS, AI-powered solutions, and digital products across Energy, Solar, Aquaculture, E-commerce, and Banking. Skilled in end-to-end UX design, user flows, wireframing, and high-fidelity Figma prototyping. Contributed to 6 in-house products, 5 client projects, and 6 independent projects, leveraging AI tools to streamline workflows and deliver user-focused designs within deadlines.",
+    "UX and Product Designer with 3+ years of experience across enterprise SaaS, AI-powered platforms and complex operational workflows. Experienced in translating user needs and business requirements into information architecture, user flows, interaction design and production-ready interfaces. Applied research, usability testing and iterative refinement on client projects; contributed to ongoing UX enhancements and AI-related requirements for in-house products. Experience spans energy, solar, aquaculture, risk assessment and AI operations.",
   /** First sentence of the summary — used for the page description. */
   summaryLead:
-    "UX/UI & Product Designer with 3+ years of experience in enterprise SaaS, AI-powered solutions, and digital products across Energy, Solar, Aquaculture, E-commerce, and Banking.",
-  /** One more line, from the ANB Systems experience paragraph. */
+    "UX and Product Designer with 3+ years of experience across enterprise SaaS, AI-powered platforms and complex operational workflows.",
+  /** One more line, verbatim from the DNV experience paragraph. */
   extraLine:
-    "Managed end-to-end UX/UI design, from requirement gathering and user flows to Figma UI design, developer handoff, and production delivery.",
-  /** A short paraphrase of the summary's own wording. */
+    "For client projects, used research, UX analysis, usability testing and feedback to refine complex workflows; for in-house products, focused on research-informed UX analysis, strategy and iterative enhancements.",
+  /** A short paraphrase of the résumé's own wording. */
   quote: "From requirements to production delivery.",
-  linkedin: "https://www.linkedin.com/in/kishore-s-80ab9824b/",
+  linkedin: "https://linkedin.com/in/kishore-s-80ab9824b/",
   behance: "https://www.behance.net/kishores39",
   languages: [
     { name: "English", level: "Speak, Read, Write" },
@@ -48,16 +50,17 @@ export const NAV = [
 ] as const;
 
 /* ------------------------------------------------------------------ */
-/* Skills — "Expertise" + "Design & AI Tools" sections of the résumé.   */
+/* Skills — "Core Competencies" + "Design and AI Tools" of the résumé.  */
 /* ------------------------------------------------------------------ */
 
-export type FamilyId = "product" | "research" | "design-tools" | "ai-tools";
+export type FamilyId = "research" | "craft" | "delivery" | "design-tools" | "ai-tools";
 
 export const FAMILIES: { id: FamilyId; label: string }[] = [
-  { id: "product", label: "Product design" },
-  { id: "research", label: "Research & flow" },
+  { id: "research", label: "Research & strategy" },
+  { id: "craft", label: "Design craft" },
+  { id: "delivery", label: "Product & delivery" },
   { id: "design-tools", label: "Design tools" },
-  { id: "ai-tools", label: "AI tools" },
+  { id: "ai-tools", label: "AI-assisted" },
 ];
 
 export interface Skill {
@@ -73,39 +76,42 @@ export interface Skill {
 }
 
 export const SKILLS: Skill[] = [
-  // Expertise
-  { id: "product-design", name: "Product Design", short: "Product", symbol: "Pd", family: "product" },
-  { id: "ux-ui", name: "UX/UI Design", short: "UX/UI", symbol: "Ux", family: "product" },
-  { id: "interaction", name: "Interaction Design", short: "Interaction", symbol: "Ix", family: "product" },
+  // Core competencies
+  { id: "research", name: "UX Research", short: "UX research", symbol: "Ur", family: "research", usedIn: ["DNV client projects"] },
+  { id: "empathy", name: "Empathy Mapping", short: "Empathy", symbol: "Em", family: "research", usedIn: ["Akerbla"] },
+  { id: "usability", name: "Usability Testing", short: "Usability", symbol: "Ut", family: "research", usedIn: ["DNV client projects"] },
   {
-    id: "prototyping",
-    name: "Prototyping & Wireframing",
-    short: "Prototyping",
-    symbol: "Pw",
-    family: "product",
+    id: "analysis",
+    name: "UX Analysis & Strategy",
+    short: "UX strategy",
+    symbol: "As",
+    family: "research",
+    usedIn: ["DNV in-house products"],
   },
-  { id: "rapid", name: "Rapid Prototyping", short: "Rapid proto", symbol: "Rp", family: "product" },
-  { id: "responsive", name: "Responsive Design", short: "Responsive", symbol: "Rd", family: "product" },
-  { id: "ucd", name: "User Centred Design", short: "User centred", symbol: "Uc", family: "research" },
-  { id: "stories", name: "Use Case And User Story", short: "User story", symbol: "Us", family: "research" },
-  { id: "journey", name: "User Journey Mapping", short: "Journeys", symbol: "Uj", family: "research" },
-  { id: "ia", name: "Information Architecture", short: "Info arch.", symbol: "Ia", family: "research" },
+  { id: "ia", name: "Information Architecture", short: "Info arch.", symbol: "Ia", family: "research", usedIn: ["Akerbla"] },
   {
     id: "flows",
-    name: "User Flows",
+    name: "User Journeys & Flows",
     short: "User flows",
     symbol: "Uf",
     family: "research",
-    usedIn: ["Smart-PHA", "ONCORE", "Akerbla"],
+    usedIn: ["Smart-PHA", "eTRACK+"],
   },
+  { id: "interaction", name: "Interaction Design", short: "Interaction", symbol: "Ix", family: "craft", usedIn: ["Smart-PHA", "eTRACK+"] },
+  { id: "wireframing", name: "Wireframing", short: "Wireframing", symbol: "Wf", family: "craft" },
+  { id: "prototyping", name: "Prototyping", short: "Prototyping", symbol: "Pt", family: "craft" },
+  { id: "designsystems", name: "Design Systems", short: "Design sys.", symbol: "Ds", family: "craft" },
+  { id: "saas", name: "Enterprise SaaS", short: "Ent. SaaS", symbol: "Ss", family: "delivery" },
+  { id: "aiux", name: "AI Product UX", short: "AI product UX", symbol: "Ax", family: "delivery", usedIn: ["AMC", "eTRACK+", "DRM"] },
   {
     id: "stakeholder",
     name: "Stakeholder Collaboration",
     short: "Stakeholders",
     symbol: "Sc",
-    family: "research",
-    usedIn: ["ANB Systems — with BAs, stakeholders, and developers"],
+    family: "delivery",
+    usedIn: ["DNV — with business analysts, stakeholders and engineers"],
   },
+  { id: "handoff", name: "Developer Handoff", short: "Handoff", symbol: "Dh", family: "delivery", usedIn: ["eTRACK+"] },
   // Design tools
   {
     id: "figma",
@@ -113,25 +119,26 @@ export const SKILLS: Skill[] = [
     short: "Figma",
     symbol: "Fi",
     family: "design-tools",
-    usedIn: ["eTRACK+", "eTRM", "Smart-PHA", "ONCORE", "IESO", "Akerbla", "AMC"],
+    usedIn: ["DNV — requirements through Figma design and handoff", "IESO"],
   },
   { id: "sketch", name: "Sketch", short: "Sketch", symbol: "Sk", family: "design-tools" },
   { id: "uxpin", name: "UXPin", short: "UXPin", symbol: "Up", family: "design-tools" },
-  { id: "photoshop", name: "Photoshop", short: "Photoshop", symbol: "Ps", family: "design-tools" },
+  { id: "photoshop", name: "Adobe Photoshop", short: "Photoshop", symbol: "Ps", family: "design-tools" },
   { id: "illustrator", name: "Illustrator", short: "Illustrator", symbol: "Ai", family: "design-tools" },
   { id: "indesign", name: "InDesign", short: "InDesign", symbol: "Id", family: "design-tools" },
   { id: "premierepro", name: "Premiere Pro", short: "Premiere", symbol: "Pr", family: "design-tools" },
-  // AI tools
+  // AI-assisted
   { id: "figmamake", name: "Figma Make", short: "Figma Make", symbol: "Fm", family: "ai-tools" },
   { id: "claude", name: "Claude", short: "Claude", symbol: "Cl", family: "ai-tools" },
   { id: "kiro", name: "Kiro", short: "Kiro", symbol: "Ki", family: "ai-tools" },
   { id: "magicpatterns", name: "Magic Patterns", short: "Magic Pat.", symbol: "Mp", family: "ai-tools" },
   { id: "chatgpt", name: "ChatGPT", short: "ChatGPT", symbol: "Cg", family: "ai-tools" },
-  { id: "copiolet", name: "Copiolet", short: "Copiolet", symbol: "Co", family: "ai-tools" },
+  { id: "copilot", name: "Microsoft Copilot", short: "Copilot", symbol: "Co", family: "ai-tools" },
 ];
 
 /* ------------------------------------------------------------------ */
-/* Work — "Inhouse Products" and "Client Projects" of the résumé.       */
+/* Work — "Selected Project Experience" + "Additional Project           */
+/* Experience" of the résumé, wording verbatim.                          */
 /* ------------------------------------------------------------------ */
 
 export interface ProjectStat {
@@ -142,34 +149,83 @@ export interface ProjectStat {
 
 export interface Project {
   id: string;
-  group: "inhouse" | "client";
+  group: "selected" | "additional";
   /** number within its group */
   index: string;
   title: string;
   kicker: string;
-  /** verbatim from the résumé */
-  description: string;
-  features: string[];
+  /** paragraphs, verbatim from the résumé */
+  paragraphs: string[];
   tags: string[];
   stats: ProjectStat[];
 }
 
 export const PROJECT_GROUPS = [
-  { id: "inhouse", label: "In-house products", note: "ANB Systems a DNV Company" },
-  { id: "client", label: "Client projects", note: "Independently designed" },
+  { id: "selected", label: "Selected projects" },
+  { id: "additional", label: "Additional projects" },
 ] as const;
 
 export const PROJECTS: Project[] = [
   {
-    id: "etrack",
-    group: "inhouse",
+    id: "smartpha",
+    group: "selected",
     index: "01",
+    title: "Smart-PHA",
+    kicker: "Enterprise risk-assessment platform",
+    paragraphs: [
+      "Independently designed 180+ screens within four months, translating complex risk-assessment requirements into structured user flows and implementation-ready interfaces.",
+      "Built risk matrix configuration, severity/likelihood/detectability settings, worksheet customization and support-request experiences from scratch, organizing technical workflows into consistent interaction patterns.",
+    ],
+    tags: ["Risk assessment", "User flows", "Interaction patterns"],
+    stats: [
+      { value: 180, suffix: "+", label: "Screens" },
+      { value: 4, label: "Months" },
+    ],
+  },
+  {
+    id: "amc",
+    group: "selected",
+    index: "02",
+    title: "AMC — Acumen Management Console",
+    kicker: "Enterprise AI agent management",
+    paragraphs: [
+      "Independently designed 50+ screens in two months for AI agent management, monitoring and operational workflows; designs were implemented in the product.",
+      "Designed persona-driven Sessions, Traces and Dashboard experiences with issue prioritization, filtering, performance visibility and contextual navigation to support investigation of AI activity.",
+    ],
+    tags: ["AI agents", "Monitoring", "Dashboards"],
+    stats: [
+      { value: 50, suffix: "+", label: "Screens" },
+      { value: 2, label: "Months" },
+    ],
+  },
+  {
+    id: "akerbla",
+    group: "selected",
+    index: "03",
+    title: "Akerbla",
+    kicker: "Aquaculture and ocean health · Norway-based project",
+    paragraphs: [
+      "Independently designed 100+ screens in four months for a multi-site aquaculture portal; project completed and approved by the client.",
+      "Used empathy mapping, qualitative UX exploration and information architecture to shape a centralized My Sites dashboard, site-status indicators, map view, filtering, alerts and direct access to reports.",
+      "Created reusable components and a consistent visual hierarchy to support site monitoring, navigation and operational information discovery.",
+    ],
+    tags: ["Aquaculture", "Norway", "Reusable components"],
+    stats: [
+      { value: 100, suffix: "+", label: "Screens" },
+      { value: 4, label: "Months" },
+    ],
+  },
+  {
+    id: "etrack",
+    group: "selected",
+    index: "04",
     title: "eTRACK+",
-    kicker: "In-house product",
-    description:
-      "Worked on a core product that automates utility application processing. Delivered 30+ enhancements, 12+ AI-related requirements, and 2 major design revamps. Focused on usability improvements, translating BA requirements into UX solutions and Figma UI designs through production release.",
-    features: ["Utility application processing", "Usability improvements", "BA requirements into UX solutions", "Figma UI designs", "AI-related requirements", "Through production release"],
-    tags: ["Utilities", "AI-related", "Figma UI"],
+    kicker: "Enterprise utility application-processing product",
+    paragraphs: [
+      "Delivered 30+ enhancements, 12+ AI-related requirements and two major design revamps, contributing to usability improvements across complex application-processing workflows.",
+      "Translated business requirements into user flows and interaction patterns for existing product features, with emphasis on navigation clarity, interface consistency and development handoff.",
+    ],
+    tags: ["Utilities", "AI-related", "Developer handoff"],
     stats: [
       { value: 30, suffix: "+", label: "Enhancements" },
       { value: 12, suffix: "+", label: "AI-related requirements" },
@@ -177,15 +233,30 @@ export const PROJECTS: Project[] = [
     ],
   },
   {
+    id: "oncore",
+    group: "additional",
+    index: "01",
+    title: "ONCORE",
+    kicker: "Solar application",
+    paragraphs: [
+      "Independently designed 150+ high-fidelity UI screens in two months, translating functional requirements into consistent interfaces and supporting client handover.",
+    ],
+    tags: ["Solar", "High-fidelity UI", "Client handover"],
+    stats: [
+      { value: 150, suffix: "+", label: "Screens" },
+      { value: 2, label: "Months" },
+    ],
+  },
+  {
     id: "drm",
-    group: "inhouse",
+    group: "additional",
     index: "02",
     title: "DRM",
-    kicker: "In-house product",
-    description:
-      "Contributed to a document management platform with OCR-based extraction and processing. Delivered 20+ requirements and 1 major design revamp, including AI-related enhancements. Worked with stakeholders to understand client needs and deliver UX/UI improvements through development sprints.",
-    features: ["Document management platform", "OCR-based extraction and processing", "AI-related enhancements", "Stakeholder collaboration", "UX/UI improvements", "Development sprints"],
-    tags: ["Document management", "OCR", "AI-related"],
+    kicker: "Document extraction and management · In-house product",
+    paragraphs: [
+      "Contributed 20+ requirements and one major design revamp for an OCR-based document extraction and management platform connected with eTRACK+. Designed interfaces supporting document-processing and review workflows, including AI-related enhancements.",
+    ],
+    tags: ["OCR", "Document management", "AI-related"],
     stats: [
       { value: 20, suffix: "+", label: "Requirements" },
       { value: 1, label: "Major design revamp" },
@@ -193,89 +264,27 @@ export const PROJECTS: Project[] = [
   },
   {
     id: "etrm",
-    group: "inhouse",
+    group: "additional",
     index: "03",
     title: "eTRM",
-    kicker: "In-house product",
-    description:
-      "Worked on a specialised solar meter calculation application, delivering 20+ feature enhancements across development sprints. Translated business requirements into user flows and Figma UI designs, focusing on usability and effective implementation of new features.",
-    features: ["Solar meter calculation", "Feature enhancements", "Business requirements into user flows", "Figma UI designs", "Usability focus", "Development sprints"],
-    tags: ["Solar", "Meter calculation", "Figma UI"],
+    kicker: "Solar measure calculation and review · In-house product",
+    paragraphs: [
+      "Delivered 20+ feature enhancements for a measure calculation and review application, including AI Studio-related workflows; organized calculation and review information into clear, usable interfaces.",
+    ],
+    tags: ["Solar", "Calculation & review", "AI Studio"],
     stats: [{ value: 20, suffix: "+", label: "Feature enhancements" }],
   },
   {
-    id: "smartpha",
-    group: "client",
-    index: "01",
-    title: "Smart-PHA",
-    kicker: "Client project · DNV",
-    description:
-      "Independently designed 180+ screens from scratch within 4 months for DNV's Smart-PHA project. Managed the UX process, translated requirements into user flows and high-fidelity Figma designs, and collaborated with the project team through production release.",
-    features: ["Designed from scratch", "Managed the UX process", "User flows", "High-fidelity Figma designs", "Project team collaboration", "Through production release"],
-    tags: ["DNV", "User flows", "Hi-fi Figma"],
-    stats: [
-      { value: 180, suffix: "+", label: "Screens" },
-      { value: 4, label: "Months" },
-    ],
-  },
-  {
-    id: "oncore",
-    group: "client",
-    index: "02",
-    title: "ONCORE",
-    kicker: "Client project · Solar",
-    description:
-      "Independently delivered 150+ screens within 2 months for a client-driven solar application. Translated requirements into structured UX flows and high-fidelity Figma UI designs, managing the design work from initial requirements through client handover.",
-    features: ["Client-driven solar application", "Structured UX flows", "High-fidelity Figma UI", "Initial requirements", "Client handover"],
-    tags: ["Solar", "UX flows", "Hi-fi Figma"],
-    stats: [
-      { value: 150, suffix: "+", label: "Screens" },
-      { value: 2, label: "Months" },
-    ],
-  },
-  {
     id: "ieso",
-    group: "client",
-    index: "03",
+    group: "additional",
+    index: "04",
     title: "IESO",
-    kicker: "Client project · Short-term",
-    description:
-      "Completed 10+ screens within 2 weeks for a short-term client project. Analysed requirements, developed UX solutions, and created Figma UI designs, delivering the agreed scope independently and on time.",
-    features: ["Analysed requirements", "Developed UX solutions", "Figma UI designs", "Agreed scope", "Delivered on time"],
-    tags: ["Short-term", "UX solutions", "Figma UI"],
+    kicker: "Client project",
+    paragraphs: ["Independently delivered 10+ screens in two weeks, translating short-term requirements into Figma interface designs."],
+    tags: ["Client project", "Figma", "Short-term"],
     stats: [
       { value: 10, suffix: "+", label: "Screens" },
       { value: 2, label: "Weeks" },
-    ],
-  },
-  {
-    id: "akerbla",
-    group: "client",
-    index: "04",
-    title: "Akerbla",
-    kicker: "Client project · Aquaculture & Ocean Health",
-    description:
-      "Independently designed 100+ screens within 4 months for a Norway-based fish inventory and management application. Translated domain-specific requirements into UX flows and Figma UI designs, collaborating with developers during implementation and handover.",
-    features: ["Norway-based client", "Fish inventory and management", "Domain-specific requirements", "UX flows", "Figma UI designs", "Developer handover"],
-    tags: ["Aquaculture", "Ocean Health", "UX flows"],
-    stats: [
-      { value: 100, suffix: "+", label: "Screens" },
-      { value: 4, label: "Months" },
-    ],
-  },
-  {
-    id: "amc",
-    group: "client",
-    index: "05",
-    title: "AMC — Acumen Management Console",
-    kicker: "Client project · DNV",
-    description:
-      "Independently designed 50+ screens within 2 months for DNV's AI agent management platform. Designed workflows for creating, managing, monitoring, and enhancing AI agents, delivering Figma UI designs through sprint-based execution.",
-    features: ["AI agent management platform", "Creating and managing agents", "Monitoring and enhancing agents", "Figma UI designs", "Sprint-based execution"],
-    tags: ["DNV", "AI agents", "Workflows"],
-    stats: [
-      { value: 50, suffix: "+", label: "Screens" },
-      { value: 2, label: "Months" },
     ],
   },
 ];
@@ -303,7 +312,7 @@ export const EDUCATION: TimelineItem[] = [
   {
     kind: "Education",
     period: "2023 – 2024",
-    title: "Advance UX UI Program",
+    title: "Advanced UX/UI Program",
     place: "Aspira Design",
   },
 ];
@@ -311,20 +320,19 @@ export const EDUCATION: TimelineItem[] = [
 export const EXPERIENCE: TimelineItem[] = [
   {
     kind: "Experience",
-    period: "Jan 2023 – July 2024",
+    period: "Jan 2023 – Jul 2024",
     title: "Digital Marketing / Web Designing Executive",
-    place: "Fusion De Nova · Chennai",
-    text: "Lead digital marketing and web design initiatives, combining creative design with data-driven strategies to enhance brand presence and user experience. Managed multi-channel campaigns focused on engagement and ROI, and designed conversion-driven websites aligned with business goals.",
+    place: "Fusion De Nova · Chennai, India",
+    text: "Designed conversion-oriented websites and supported digital marketing initiatives aligned with business objectives and user experience.",
   },
   {
     kind: "Experience",
     period: "Aug 2024 – Present",
     title: "UX/UI Designer",
-    place: "ANB Systems a DNV Company · Chennai",
+    place: "DNV · Chennai, India",
     points: [
-      "Worked across 6 in-house products and 5 client projects spanning Energy, Solar, Aquaculture, SaaS, and AI.",
-      "Managed end-to-end UX/UI design, from requirement gathering and user flows to Figma UI design, developer handoff, and production delivery.",
-      "Collaborated with BAs, stakeholders, and developers to deliver sprint-based requirements, using AI tools to improve design efficiency.",
+      "Worked across 6 in-house products and 5 client projects, collaborating with business analysts, stakeholders and engineers from requirements analysis through Figma design, handoff and production delivery.",
+      "For client projects, used research, UX analysis, usability testing and feedback to refine complex workflows; for in-house products, focused on research-informed UX analysis, strategy and iterative enhancements.",
     ],
   },
 ];
@@ -353,44 +361,53 @@ export const HIGHLIGHTS: Highlight[] = [
     value: 3,
     suffix: "+",
     label: "Years of experience",
-    caption: "In enterprise SaaS, AI-powered solutions, and digital products.",
-    detail: "UX/UI & Product Designer",
+    caption: "Across enterprise SaaS, AI-powered platforms and complex operational workflows.",
+    detail: "UX and Product Designer",
   },
   {
     icon: "layers",
     value: 6,
     label: "In-house products",
-    caption: "Spanning Energy, Solar, Aquaculture, SaaS, and AI.",
-    detail: "ANB Systems a DNV Company",
+    caption: "Worked with business analysts, stakeholders and engineers.",
+    detail: "DNV · Chennai",
   },
   {
     icon: "users",
     value: 5,
     label: "Client projects",
-    caption: "Smart-PHA, ONCORE, IESO, Akerbla and AMC.",
-    detail: "Independently designed",
-  },
-  {
-    icon: "spark",
-    value: 6,
-    label: "Independent projects",
-    caption: "Alongside in-house products and client projects.",
-    detail: "Leveraging AI tools to streamline workflows",
+    caption: "From requirements analysis through Figma design, handoff and production delivery.",
+    detail: "DNV · Chennai",
   },
   {
     icon: "screens",
     value: 180,
     suffix: "+",
     label: "Screens for Smart-PHA",
-    caption: "Designed from scratch within 4 months.",
-    detail: "DNV's Smart-PHA project",
+    caption: "Independently designed within four months.",
+    detail: "Enterprise risk-assessment platform",
   },
   {
-    icon: "layers",
+    icon: "screens",
+    value: 150,
+    suffix: "+",
+    label: "ONCORE screens",
+    caption: "High-fidelity UI, designed in two months.",
+    detail: "Solar application",
+  },
+  {
+    icon: "screens",
+    value: 100,
+    suffix: "+",
+    label: "Akerbla screens",
+    caption: "Multi-site aquaculture portal, in four months.",
+    detail: "Completed and approved by the client",
+  },
+  {
+    icon: "spark",
     value: 30,
     suffix: "+",
     label: "eTRACK+ enhancements",
-    caption: "Plus 12+ AI-related requirements and 2 major design revamps.",
-    detail: "In-house product",
+    caption: "Plus 12+ AI-related requirements and two major design revamps.",
+    detail: "Enterprise utility application-processing product",
   },
 ];

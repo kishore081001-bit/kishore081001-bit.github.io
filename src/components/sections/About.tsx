@@ -209,7 +209,7 @@ export default function About() {
                       </div>
                       <div>
                         <dt>Now</dt>
-                        <dd>ANB Systems</dd>
+                        <dd>DNV</dd>
                       </div>
                       <div>
                         <dt>Experience</dt>
@@ -232,11 +232,11 @@ export default function About() {
                       <li>
                         {PROFILE.altRole} · {PROFILE.role}
                       </li>
-                      <li>3+ years in enterprise SaaS, AI-powered solutions and digital products</li>
+                      <li>3+ years across enterprise SaaS, AI-powered platforms and operational workflows</li>
                       <li>
                         {EDUCATION[0].title}, {EDUCATION[0].place}
                       </li>
-                      <li>6 in-house products · 5 client projects · 6 independent projects</li>
+                      <li>6 in-house products · 5 client projects</li>
                       <li>{PROFILE.languages.map((l) => l.name).join(" · ")}</li>
                     </ul>
                     <p className="idsig">{PROFILE.name}</p>
@@ -261,7 +261,7 @@ export default function About() {
               </div>
               <div>
                 <dt>Currently</dt>
-                <dd>UX/UI Designer, ANB Systems a DNV Company</dd>
+                <dd>UX/UI Designer, DNV</dd>
               </div>
               <div>
                 <dt>Languages</dt>

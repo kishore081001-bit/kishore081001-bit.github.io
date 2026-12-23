@@ -95,6 +95,63 @@ export const CONCEPT: Record<string, ReactElement> = {
       <circle cx="41" cy="24" r="3" />
     </g>
   ),
+  research: (
+    <g {...L}>
+      <circle cx="21" cy="21" r="11" />
+      <path d="m29 29 12 12M16 21h10M21 16v10" />
+    </g>
+  ),
+  empathy: (
+    <g {...L}>
+      <circle cx="24" cy="24" r="5" />
+      <path d="M24 6v8M24 34v8M6 24h8M34 24h8" />
+      <circle cx="24" cy="24" r="17" strokeDasharray="2 3.5" />
+    </g>
+  ),
+  usability: (
+    <g {...L}>
+      <rect x="6" y="9" width="36" height="26" rx="3" />
+      <path d="m17 22 5 5 9-10M16 41h16" />
+    </g>
+  ),
+  analysis: (
+    <g {...L}>
+      <path d="M7 41V7M7 41h34" />
+      <path d="m13 31 8-9 6 5 12-15" />
+      <circle cx="39" cy="12" r="2" />
+    </g>
+  ),
+  wireframing: (
+    <g {...L}>
+      <rect x="7" y="7" width="34" height="34" rx="3" strokeDasharray="3 3" />
+      <path d="M7 17h34M19 17v24" />
+    </g>
+  ),
+  designsystems: (
+    <g {...L}>
+      <rect x="6" y="6" width="15" height="15" rx="3" />
+      <rect x="27" y="6" width="15" height="15" rx="7.5" />
+      <rect x="6" y="27" width="15" height="15" rx="7.5" />
+      <path d="m34.5 27 7.5 15H27z" />
+    </g>
+  ),
+  saas: (
+    <g {...L}>
+      <path d="M14 36a9 9 0 0 1-1-17.9A11 11 0 0 1 34 15a9 9 0 0 1 1 18" />
+      <path d="M14 36h21" />
+    </g>
+  ),
+  aiux: (
+    <g {...L}>
+      <rect x="9" y="9" width="30" height="30" rx="5" />
+      <path d="M24 17c.7 4.6 2.4 6.3 7 7-4.6.7-6.3 2.4-7 7-.7-4.6-2.4-6.3-7-7 4.6-.7 6.3-2.4 7-7z" />
+    </g>
+  ),
+  handoff: (
+    <g {...L}>
+      <path d="m16 14-9 10 9 10M32 14l9 10-9 10M27 10l-6 28" />
+    </g>
+  ),
   stakeholder: (
     <g {...L}>
       <circle cx="18" cy="24" r="11" />
